@@ -1,5 +1,7 @@
 ﻿# Browser Use teardown: how 87K stars learned to see the web
 
+<a href="README.zh-CN.md">简体中文</a>
+
 Most browser agents look at the web the way you look at a foreign city through a taxi window — screenshots, blurry context, and a lot of guessing. Browser Use looks at it the way a browser does. Raw DOM. Raw CDP. No middleman.
 
 That difference — vision-first vs DOM-first — is the single design choice that explains why Browser Use finishes tasks in 68 seconds while Claude Computer Use takes 285 and OpenAI's CUA needs 330.

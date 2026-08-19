@@ -1,5 +1,7 @@
 ﻿# Dify: 30+ Vector Databases, a Plugin Daemon That Runs Separately, and 1.2 Million Lines of "Make AI Easy"
 
+<a href="README.zh-CN.md">简体中文</a>
+
 ## TL;DR
 
 - **What it is** — The most popular open-source platform for building AI apps visually: drag-and-drop workflows, built-in RAG, plugin marketplace, multi-tenant everything

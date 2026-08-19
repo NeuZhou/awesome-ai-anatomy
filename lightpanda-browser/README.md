@@ -1,5 +1,7 @@
 ﻿# Lightpanda: The Zig Browser That's 9x Faster Than Chrome — Thanks to a Bitcast Trick Nobody Uses
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > I spent a week inside 90K lines of Zig to understand what it takes to build a browser engine from zero — not a Chromium fork, not a WebKit patch, but a real parser-to-CDP pipeline written in a language most web developers have never touched.
 
 ## At a Glance

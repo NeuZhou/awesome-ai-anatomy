@@ -1,5 +1,7 @@
 # Cross-Cutting Analysis: 10 AI Agent Architectures Compared
 
+<a href="CROSS-CUTTING.zh-CN.md">简体中文</a>
+
 > A horizontal comparison of architecture patterns, context management, tool systems, security postures, and technology choices across 10 dissected AI projects — with evidence drawn from source-level teardowns.
 
 ---

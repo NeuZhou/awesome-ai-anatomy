@@ -1,5 +1,7 @@
 # DX & Extensibility Patterns Across 15 AI Agent Projects
 
+<a href="dx-patterns.zh-CN.md">简体中文</a>
+
 > A developer experience analysis of how AI agent projects handle extensibility, configuration, onboarding, and community. Based on source-level teardowns of 15 projects in the awesome-ai-anatomy collection.
 
 ---

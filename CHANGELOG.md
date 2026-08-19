@@ -1,5 +1,7 @@
 # Changelog
 
+<a href="CHANGELOG.zh-CN.md">简体中文</a>
+
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]

@@ -1,5 +1,7 @@
 # Architecture Insights: Patterns & Anti-Patterns Across 15 AI Agent Projects
 
+<a href="architecture-insights.zh-CN.md">简体中文</a>
+
 > Cross-cutting analysis of claude-code, cline, codex-cli, deer-flow, dify, goose, guardrails-ai, hermes-agent, lightpanda-browser, mempalace, mirofish, oh-my-claudecode, oh-my-codex, openhands, and pi-mono.
 
 ---

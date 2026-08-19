@@ -1,5 +1,7 @@
 ﻿# OpenHands: 10 Ways to Manage Memory on Purpose, 70K Stars, 400K Lines of Mid-Migration Python
 
+<a href="README.zh-CN.md">简体中文</a>
+
 ## TL;DR
 
 - **What it is** - The most popular open-source "build your own Devin" platform, with Docker sandboxing, 6 agent types, and a resolver that auto-fixes GitHub issues

@@ -1,5 +1,7 @@
 ﻿# MiroFish: What 'Collective Intelligence' Means Inside a 50K-Star Simulation Engine
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > I expected to find some clever collective intelligence algorithm — particle swarm, ant colony, or at least some evolutionary computation variant. Cloned the repo, read the code. The core prediction capability runs entirely on LLM role-playing + social media simulation. That finding made me rethink what "collective intelligence" means in 2026 — and I came away impressed by how effectively they've packaged this approach.
 
 ## At a Glance

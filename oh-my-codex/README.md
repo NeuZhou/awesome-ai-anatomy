@@ -1,5 +1,7 @@
 ﻿# oh-my-codex: 30 Agents, Git Worktrees, and the Same Dev Who Shipped OMC Did It Again
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > The same developer's second take on multi-agent orchestration is where the real lessons live. OMX solves every problem OMC left open - file conflicts, no plugin system, fixed worker count - each with a different architectural choice. This is what iterative learning looks like in code.
 
 ## TL;DR

@@ -2,6 +2,8 @@
 
 # Claude Code: 510K Lines, a 1729-Line Agentic Core, and 18 Virtual Pet Species Hidden in a Coding Agent
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > Anthropic's coding agent leaked through an npm source map. 510K lines of TypeScript, 1,903 files — the entire architecture exposed. Here's what's inside.
 
 > **TL;DR:**

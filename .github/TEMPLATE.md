@@ -1,5 +1,7 @@
 # Teardown Template — awesome-ai-anatomy
 
+<a href="TEMPLATE.zh-CN.md">简体中文</a>
+
 > Use this template for every project teardown. Sections marked [REQUIRED] must be included. Sections marked [IF APPLICABLE] can be skipped if not relevant.
 
 ---
