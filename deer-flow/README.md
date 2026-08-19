@@ -1,5 +1,7 @@
 ﻿# DeerFlow 2.0: How ByteDance's Agent Framework Actually Works
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > I read through the DeerFlow 2.0 source code to understand what's inside a 58K-star agent harness. Here's what I found and what impressed me.
 
 > **TL;DR:** DeerFlow runs every message through a 14-layer middleware chain — get the order wrong and you get bugs nobody can diagnose. The loop detection (hash-based, warn at 3, kill at 5 repeats) is worth stealing. The security model is designed for trusted network deployment, delegating auth and RBAC to external layers for public use.

@@ -1,5 +1,7 @@
 ﻿# Guardrails AI: A 1076-Line Core Class Guarding Your LLM's Output — and the Reask Loop That Makes It Work
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > Guardrails AI is closer to a package manager with a validation engine bolted on than to a security tool — and that distinction matters more than the branding suggests.
 
 ## At a Glance

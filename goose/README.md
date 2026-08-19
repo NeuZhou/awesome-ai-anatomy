@@ -1,5 +1,7 @@
 ﻿# Goose: 31 Env Vars Blocklisted for DLL Injection, 200K Lines of Rust
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > Goose is more than a "Rust agent." The agent loop is deliberately thin because the real insight is the MCP extension bus, with the LLM acting as a scheduler. That distinction matters more than the language choice.
 
 ## TL;DR

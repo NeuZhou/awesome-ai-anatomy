@@ -4,6 +4,8 @@ about: "Found an error in a teardown? Let us know"
 labels: bug
 ---
 
+<a href="bug-report.zh-CN.md">简体中文</a>
+
 ## Which teardown?
 
 **Project:** 

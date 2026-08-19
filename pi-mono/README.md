@@ -1,5 +1,7 @@
 ﻿# Pi Mono: A "Stealth Mode" That Impersonates Claude Code's Tool Names, 147K Lines
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > Mario Zechner (the libGDX guy) built a Claude Code alternative, and you can tell it's from a game developer. Scene-graph thinking applied to LLM provider abstraction, lazy loading patterns borrowed from texture streaming, and a "stealth mode" that renames tools to match Claude Code's exact casing. The website is literally called `shittycodingagent.ai`.
 
 ## TL;DR

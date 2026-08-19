@@ -1,5 +1,7 @@
 ﻿# oh-my-claudecode: 19 Agents Coordinated via mkdir-Based Locks, 194K Lines of TypeScript
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > The most ambitious agent orchestration system I've torn down yet. A Claude Code plugin coordinates 19 specialized agents across 3 different AI models — and they talk to each other through the filesystem using old-school Unix locking. I read 194K lines and came away genuinely impressed.
 
 > **TL;DR:**

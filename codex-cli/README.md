@@ -1,5 +1,7 @@
 ﻿# OpenAI Codex CLI: An AI That Reviews Its Own AI, 549K Lines of Rust, and 17K Lines of Sandbox Code
 
+<b>English</b> | <a href="README.zh-CN.md">简体中文</a>
+
 > OpenAI built a coding agent in Rust. Not TypeScript, not Python - Rust. 549K lines across 88 crates. The wildest part isn't the language choice though. It's that they built a second AI whose entire job is to look at what the first AI wants to do and decide if it's safe. An AI reviewing an AI. If that sounds circular, well, it kind of is - and that's what makes it interesting.
 
 > **TL;DR:**

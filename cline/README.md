@@ -1,5 +1,7 @@
 ﻿# Cline: 60K Stars, a 3,756-Line Core Class, and the VS Code Extension That Became an Agent Framework
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > The most popular open-source coding agent is a VS Code sidebar panel. 560K lines of TypeScript, 40+ API providers, 28 tools, a hooks system, sub-agents, browser automation, MCP integration, and a "Focus Chain" task tracker — all stuffed into a single extension. I read every key file and found a codebase that grew organically from a weekend project into an enterprise platform, every layer reflecting a phase of that journey.
 
 ## At a Glance

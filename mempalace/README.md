@@ -1,5 +1,7 @@
 ﻿# MemPalace: 9,000 Lines of Python, 30,000 Stars, and an Actress
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > A Resident Evil star and a developer open-sourced a ChromaDB wrapper with a metaphor layer. Four days later it has 30K stars and a community that actively stress-tested the README claims. The 4-layer memory stack is a genuinely good idea. AAAK is ambitious and still evolving. The benchmarks are real — once you read the asterisks.
 
 ## At a Glance

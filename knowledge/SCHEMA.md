@@ -1,5 +1,7 @@
 # Knowledge Base Schema
 
+<a href="SCHEMA.zh-CN.md">简体中文</a>
+
 ## Pattern Format (patterns/*.yaml)
 
 ```yaml

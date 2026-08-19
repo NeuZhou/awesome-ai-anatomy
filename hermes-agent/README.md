@@ -1,5 +1,7 @@
 ﻿# Hermes Agent: Skills That Rewrite Themselves After Every Mistake, 260K Lines of Python
 
+<a href="README.zh-CN.md">简体中文</a>
+
 > Someone on HN called Hermes "the OpenClaw killer." I went and read the source code. Turns out it's OpenClaw rewritten in Python with three additions worth caring about: skills that auto-create and self-improve from experience, FTS5 session search for cross-session recall, and frozen memory snapshots that preserve your prompt cache. It also ships a `hermes claw migrate` command, which tells you everything about where the code came from.
 
 ## TL;DR

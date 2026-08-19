@@ -1,5 +1,7 @@
 # AI Agent Framework Comparison
 
+<a href="COMPARISON.zh-CN.md">简体中文</a>
+
 We compared 15 AI agent projects on architecture, security, context strategy, and more -- based on what's actually in the source code, not what the landing page claims. For detailed, filterable comparison with additional dimensions, use the interactive tool.
 
 **[Interactive Comparison Tool](https://neuzhou.github.io/awesome-ai-anatomy/comparison.html)** -- filter, search, and compare projects side by side.

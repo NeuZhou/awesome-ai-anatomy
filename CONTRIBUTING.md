@@ -1,5 +1,7 @@
 # Contributing to Awesome AI Anatomy
 
+<a href="CONTRIBUTING.zh-CN.md">简体中文</a>
+
 Thanks for wanting to contribute! Here's how.
 
 ## 🐛 Fix Errors
